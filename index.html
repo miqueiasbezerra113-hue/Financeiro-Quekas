@@ -7,6 +7,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#F5F7FA">
 <title>Finanças</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Finanças">
 <style>
 :root{--bg:#F5F7FA;--card:#fff;--up:#fff;--tx:#0F172A;--sub:#64748B;--bd:#E2E8F0;--in:#F8FAFC;--pri:#0F172A;--onpri:#fff;--ok:#16805A;--no:#CF3F5A;--wt:#9A6700;--wb:#FFF1D6;--sh:0 1px 3px #0000000f,0 4px 12px #0000000a;color-scheme:light}
 [data-theme=dark]{--bg:#0B1220;--card:#131C2E;--up:#1B2740;--tx:#E6EDF7;--sub:#94A3B8;--bd:#243049;--in:#0B1220;--pri:#E6EDF7;--onpri:#0B1220;--ok:#22C55E;--no:#F87171;--wt:#FBBF24;--wb:#33270B;--sh:0 0 0 1px var(--bd);color-scheme:dark}
@@ -56,14 +61,14 @@ label{display:block;margin-top:12px;font-weight:600}label>*{margin-top:4px}label
 </head>
 <body>
 <div class="wrap">
-<header><h1>Finanças</h1><select id="mes" aria-label="Mês"></select><button id="upd" aria-label="Atualizar">↻</button><button id="cfg" aria-label="Configurações">⚙️</button></header>
+<header><img src="icon-192.png" alt="" width="32" height="32" style="border-radius:8px"><h1>Finanças</h1><select id="mes" aria-label="Mês"></select><button id="upd" aria-label="Atualizar">↻</button><button id="cfg" aria-label="Configurações">⚙️</button></header>
 <main id="app"></main>
 </div>
 <nav id="nav"></nav>
 <dialog id="dlg" aria-label="Formulário"></dialog>
 <div id="toast" popover="manual" role="status"></div>
 <script>
-const API_URL = "https://script.google.com/macros/s/AKfycbwhOOGp3BTMG2I33Xe6p85v-IWpviRWGh0YDBw9Apk0e24HK3wfmKb0H-OpAh3PFK3a/exec"; // cole aqui a URL do seu Web App
+const API_URL = "COLE_AQUI_SUA_URL_DO_WEB_APP"; // cole aqui a URL do seu Web App
 
 /* ===== Estado e utilidades ===== */
 const $=s=>document.querySelector(s), dlg=$('#dlg'), app=$('#app');
