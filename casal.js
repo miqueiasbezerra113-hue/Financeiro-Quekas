@@ -6,14 +6,14 @@
 
 /* ================= CONFIGURAÇÃO (edite só aqui) ================= */
 const CASAL = {
-  eu: 'Yasmim',                        // quem usa ESTE app
-  parceiro: 'Miqueas',
-  urlEu: 'COLE_AQUI_A_URL_DO_SEU_WEB_APP_CASAL',
-  urlParceiro: 'COLE_AQUI_A_URL_DO_WEB_APP_CASAL_DELE',
+  eu: 'Miqueias',                        // quem usa ESTE app
+  parceiro: 'Yasmim',
+  urlEu: 'https://script.google.com/macros/s/AKfycbwhOOGp3BTMG2I33Xe6p85v-IWpviRWGh0YDBw9Apk0e24HK3wfmKb0H-OpAh3PFK3a/exec',
+  urlParceiro: 'https://script.google.com/macros/s/AKfycbyhJTOypbxGkJ9QyLph5YEZ-ByY642h9sTe7BaGJh6kDUWG0S_idGxSVxWnmyAiQqHQ/exec',
   pinPessoal: '',                      // opcional: deixe vazio para não usar senha
   pinCasal: '',                        // opcional: deixe vazio para não usar senha
-  bloqueio: 'casal',                   // digital / Face ID: 'casal' = só a tela Casal | 'app' = app inteiro | 'nenhum'
-  travarApos: 60                       // segundos fora do app até pedir a biometria de novo
+  bloqueio: 'app',                   // digital / Face ID: 'casal' = só a tela Casal | 'app' = app inteiro | 'nenhum'
+  travarApos: 600                       // segundos fora do app até pedir a biometria de novo
 };
 /* urlEu = a SUA URL; urlParceiro = a URL dele. */
 
